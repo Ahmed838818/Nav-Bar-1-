@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+box-sizing: border-box;
+padding: 0px;
+margin: 0px;
+font-family: "poppins" , sans-serif;}
+
+body{
+background-color: rgb(34, 34, 34) ;
+font-size: clamp(14px, 2vw, 20px) ;}
+
+img { 
+display: block;background-color:rgb(49, 49, 49) ;
+width: clamp(70px,  10vw, 160px); /* responsive width */
+height: auto; /* يحافظ على النسبة */
+max-width: 15%; 
+min-width: 10%;
+cursor: pointer;
+margin: 5px;
+} 
+#fasfa {display: none;}
+li , a {
+  background-color:transparent;
+  list-style: none;
+  font-weight: 500;
+  text-decoration: none;
+  color: white;
+  display: inline-block;}
+
+header{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 5px 10px;
+background-color:rgb(49, 49, 49) ;}
+
+.nav-links {background-color:rgb(49, 49, 49) ;
+display: flex;
+padding: 0 20px;
+gap: clamp(10px, 6vw, 28px);
+transition: all 0.4s ease;}
+
+.nav-links a {
+padding: 0 10px;
+transition: all 0.4s ease;}
+
+
+.links a:hover {transform: scale(1.1);
+color: rgb(255, 255, 255);
+background-color:  rgb(34, 34, 34);
+border-radius: 18px;
+transition: all 0.4s ease;}
+
+.nav-links a:active {
+  transform: scale(0.95);}
+
+ .active{
+background-color:  rgb(34, 34, 34);
+border-radius: 18px;  
+}
+
+@media (max-width: 700px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100vw;
+    align-items: center;
+    background: rgba(87, 86, 86, 0.288);
+  position: absolute;
+    top: 60px;
+   right: 9px;
+    padding: 10px;
+    border-radius: 8px;
+  }
+  .nav-links.active-menu {
+    display: flex;
+  }
+  #fasfa {
+    display: block;
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+    margin-right: 10px;
+  }
+}
+
+

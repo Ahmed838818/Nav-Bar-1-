@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nav Bar ( 1 )</title>
+<link rel="stylesheet" href="nav bar1.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!--nav bar-->
+<header>
+ <img src="logo.png" alt="Logo" class="logo">
+<nav>
+<ul class="nav-links">
+
+<li class="links"><a  class="active" href="#home">Home</a></li>
+<li class="links"><a href="#about">About</a></li>
+<li class="links"><a href="#services">Services</a></li>
+<li class="links"><a href="#contact">Contact</a></li>
+
+</ul>
+<i id="fasfa" class="fas fa-bars"></i>
+</nav>
+
+</header>
+
+<script>
+const menu = document.querySelector('#fasfa');
+const navLinks = document.querySelector('.nav-links');
+
+menu.addEventListener('click', () => {
+  navLinks.classList.toggle('active-menu');
+});
+
+</script>
+
+
+</body>
+</html>
